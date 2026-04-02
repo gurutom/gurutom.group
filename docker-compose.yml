@@ -1,0 +1,9 @@
+services:
+  web:
+    build: .
+    ports:
+      - "3700:3700"
+    environment:
+      - NODE_ENV=production
+      - PORT=3700
+    restart: unless-stopped
